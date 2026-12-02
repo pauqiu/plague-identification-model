@@ -1,0 +1,86 @@
+[
+  {
+    "fila": "Agalla de mango, ambos aciertan",
+    "path": "data/raw/multicrop/mango_gall_midge/mango gall midge (12).jpg",
+    "efficientnet_prediction": "mango_gall_midge",
+    "mobilenet_prediction": "mango_gall_midge",
+    "efficientnet_map": [
+      10,
+      10
+    ],
+    "mobilenet_map": [
+      7,
+      7
+    ]
+  },
+  {
+    "fila": "Green mirid, ambos aciertan",
+    "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00648.jpg",
+    "efficientnet_prediction": "tea_green_mirid",
+    "mobilenet_prediction": "tea_green_mirid",
+    "efficientnet_map": [
+      10,
+      10
+    ],
+    "mobilenet_map": [
+      7,
+      7
+    ]
+  },
+  {
+    "fila": "Green mirid que EfficientNet llama sana",
+    "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00972.jpg",
+    "efficientnet_prediction": "healthy",
+    "mobilenet_prediction": "tea_green_mirid",
+    "efficientnet_map": [
+      10,
+      10
+    ],
+    "mobilenet_map": [
+      7,
+      7
+    ]
+  },
+  {
+    "fila": "Green mirid que ambos llaman helopeltis",
+    "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00694.jpg",
+    "efficientnet_prediction": "tea_helopeltis",
+    "mobilenet_prediction": "tea_helopeltis",
+    "efficientnet_map": [
+      10,
+      10
+    ],
+    "mobilenet_map": [
+      7,
+      7
+    ]
+  },
+  {
+    "fila": "Green mirid que ambos llaman sana",
+    "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00439.jpg",
+    "efficientnet_prediction": "healthy",
+    "mobilenet_prediction": "healthy",
+    "efficientnet_map": [
+      10,
+      10
+    ],
+    "mobilenet_map": [
+      7,
+      7
+    ]
+  },
+  {
+    "fila": "Hoja sana de té, ambos aciertan",
+    "path": "data/raw/tealeafbd/healthy/healthy_00009.jpg",
+    "efficientnet_prediction": "healthy",
+    "mobilenet_prediction": "healthy",
+    "efficientnet_map": [
+      10,
+      10
+    ],
+    "mobilenet_map": [
+      7,
+      7
+    ]
+  }
+]

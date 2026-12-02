@@ -1,0 +1,158 @@
+{
+  "spatial": {
+    "efficientnet_b3": [
+      10,
+      10
+    ],
+    "mobilenet_v2": [
+      7,
+      7
+    ]
+  },
+  "cases": [
+    {
+      "kind": "mango_ok",
+      "path": "data/raw/multicrop/mango_gall_midge/mango gall midge (12).jpg",
+      "crop": "mango",
+      "true_label": "mango_gall_midge",
+      "efficientnet_prediction": "mango_gall_midge",
+      "mobilenet_prediction": "mango_gall_midge",
+      "file": "mango_ok_00_mango gall midge (12).png"
+    },
+    {
+      "kind": "mango_ok",
+      "path": "data/raw/multicrop/mango_gall_midge/mango gall midge (99).jpg",
+      "crop": "mango",
+      "true_label": "mango_gall_midge",
+      "efficientnet_prediction": "mango_gall_midge",
+      "mobilenet_prediction": "mango_gall_midge",
+      "file": "mango_ok_01_mango gall midge (99).png"
+    },
+    {
+      "kind": "tea_ok",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00031.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "tea_green_mirid",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "tea_ok_00_green_mirid_bug_00031.png"
+    },
+    {
+      "kind": "tea_ok",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00648.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "tea_green_mirid",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "tea_ok_01_green_mirid_bug_00648.png"
+    },
+    {
+      "kind": "tea_ok",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_01281.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "tea_green_mirid",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "tea_ok_02_green_mirid_bug_01281.png"
+    },
+    {
+      "kind": "missed",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00003.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "healthy",
+      "mobilenet_prediction": "healthy",
+      "file": "missed_00_green_mirid_bug_00003.png"
+    },
+    {
+      "kind": "missed",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00407.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "healthy",
+      "mobilenet_prediction": "tea_helopeltis",
+      "file": "missed_01_green_mirid_bug_00407.png"
+    },
+    {
+      "kind": "missed",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00439.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "healthy",
+      "mobilenet_prediction": "healthy",
+      "file": "missed_02_green_mirid_bug_00439.png"
+    },
+    {
+      "kind": "missed",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00676.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "healthy",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "missed_03_green_mirid_bug_00676.png"
+    },
+    {
+      "kind": "missed",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00972.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "healthy",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "missed_04_green_mirid_bug_00972.png"
+    },
+    {
+      "kind": "swap",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00084.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "tea_helopeltis",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "swap_00_green_mirid_bug_00084.png"
+    },
+    {
+      "kind": "swap",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00526.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "tea_helopeltis",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "swap_01_green_mirid_bug_00526.png"
+    },
+    {
+      "kind": "swap",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_00694.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "tea_helopeltis",
+      "mobilenet_prediction": "tea_helopeltis",
+      "file": "swap_02_green_mirid_bug_00694.png"
+    },
+    {
+      "kind": "swap",
+      "path": "data/raw/tealeafbd/tea_green_mirid_bug/green_mirid_bug_01098.jpg",
+      "crop": "tea",
+      "true_label": "tea_green_mirid",
+      "efficientnet_prediction": "tea_helopeltis",
+      "mobilenet_prediction": "tea_green_mirid",
+      "file": "swap_03_green_mirid_bug_01098.png"
+    },
+    {
+      "kind": "healthy_ok",
+      "path": "data/raw/tealeafbd/healthy/healthy_00009.jpg",
+      "crop": "tea",
+      "true_label": "healthy",
+      "efficientnet_prediction": "healthy",
+      "mobilenet_prediction": "healthy",
+      "file": "healthy_ok_00_healthy_00009.png"
+    },
+    {
+      "kind": "healthy_ok",
+      "path": "data/raw/tealeafbd/healthy/healthy_00934.jpg",
+      "crop": "tea",
+      "true_label": "healthy",
+      "efficientnet_prediction": "healthy",
+      "mobilenet_prediction": "healthy",
+      "file": "healthy_ok_01_healthy_00934.png"
+    }
+  ]
+}

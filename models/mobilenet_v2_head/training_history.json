@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "epochs_planned": 5,
+  "epochs_completed": 5,
+  "best_epoch": 5,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "selection_metric": "validation_macro_f1",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "test_set_used": false,
+  "history": [
+    {
+      "epoch": 1,
+      "seconds": 33.7,
+      "train_loss": 0.5047198292092182,
+      "train_accuracy": 0.8378378378378378,
+      "validation_loss": 0.28706648009344776,
+      "validation_accuracy": 0.9150743099787686,
+      "validation_macro_f1": 0.9011702934377319,
+      "selected": true
+    },
+    {
+      "epoch": 2,
+      "seconds": 33.1,
+      "train_loss": 0.2373070213871803,
+      "train_accuracy": 0.9300476947535771,
+      "validation_loss": 0.2183307818435686,
+      "validation_accuracy": 0.9256900212314225,
+      "validation_macro_f1": 0.9122089067225384,
+      "selected": true
+    },
+    {
+      "epoch": 3,
+      "seconds": 32.9,
+      "train_loss": 0.18673614103822136,
+      "train_accuracy": 0.9452645923234159,
+      "validation_loss": 0.18816610600506678,
+      "validation_accuracy": 0.940552016985138,
+      "validation_macro_f1": 0.9304711120926373,
+      "selected": true
+    },
+    {
+      "epoch": 4,
+      "seconds": 32.9,
+      "train_loss": 0.1563821191993182,
+      "train_accuracy": 0.9507154213036566,
+      "validation_loss": 0.17197126405009103,
+      "validation_accuracy": 0.9437367303609342,
+      "validation_macro_f1": 0.9325727128139315,
+      "selected": true
+    },
+    {
+      "epoch": 5,
+      "seconds": 32.7,
+      "train_loss": 0.13889438112152352,
+      "train_accuracy": 0.9584374290256643,
+      "validation_loss": 0.15603920096045087,
+      "validation_accuracy": 0.9447983014861996,
+      "validation_macro_f1": 0.9349855172818353,
+      "selected": true
+    }
+  ]
+}

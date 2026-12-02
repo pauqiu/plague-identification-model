@@ -1,0 +1,173 @@
+{
+  "best_epoch": 10,
+  "validation_accuracy": 0.9670912951167728,
+  "validation_macro_f1": 0.9605739264428571,
+  "pest_as_healthy": {
+    "missed": 6,
+    "pest_images": 578,
+    "rate": 0.010380622837370242
+  },
+  "tea_validation": {
+    "correct": 462,
+    "images": 492,
+    "pest_as_healthy": 5,
+    "pest_images": 354
+  },
+  "per_class": [
+    {
+      "clase": "mango_gall_midge",
+      "soporte": 74,
+      "precisi\u00f3n": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "clase": "tomato_red_mites",
+      "soporte": 150,
+      "precisi\u00f3n": 1.0,
+      "recall": 0.9933333333333333,
+      "f1": 0.9966555183946488
+    },
+    {
+      "clase": "tea_green_mirid",
+      "soporte": 189,
+      "precisi\u00f3n": 0.9880239520958084,
+      "recall": 0.873015873015873,
+      "f1": 0.9269662921348314
+    },
+    {
+      "clase": "tea_helopeltis",
+      "soporte": 89,
+      "precisi\u00f3n": 0.8113207547169812,
+      "recall": 0.9662921348314607,
+      "f1": 0.882051282051282
+    },
+    {
+      "clase": "tea_red_mites",
+      "soporte": 76,
+      "precisi\u00f3n": 0.961038961038961,
+      "recall": 0.9736842105263158,
+      "f1": 0.9673202614379085
+    },
+    {
+      "clase": "healthy",
+      "soporte": 364,
+      "precisi\u00f3n": 0.983739837398374,
+      "recall": 0.9972527472527473,
+      "f1": 0.9904502046384719
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "phase": "capa final",
+      "seconds": 36.5,
+      "train_loss": 0.6006382880002673,
+      "train_accuracy": 0.8019532137179196,
+      "validation_loss": 0.34659681496093736,
+      "validation_accuracy": 0.9044585987261147,
+      "validation_macro_f1": 0.8964756846909876,
+      "selected": true
+    },
+    {
+      "epoch": 2,
+      "phase": "capa final",
+      "seconds": 30.5,
+      "train_loss": 0.2818886036539373,
+      "train_accuracy": 0.9186918010447422,
+      "validation_loss": 0.25631216883406266,
+      "validation_accuracy": 0.9193205944798302,
+      "validation_macro_f1": 0.9078308080020404,
+      "selected": true
+    },
+    {
+      "epoch": 3,
+      "phase": "afinado",
+      "seconds": 33.6,
+      "train_loss": 0.4982635362186731,
+      "train_accuracy": 0.8251192368839427,
+      "validation_loss": 0.2649737676395985,
+      "validation_accuracy": 0.9203821656050956,
+      "validation_macro_f1": 0.8956015237469325,
+      "selected": false
+    },
+    {
+      "epoch": 4,
+      "phase": "afinado",
+      "seconds": 33.3,
+      "train_loss": 0.2871172084284186,
+      "train_accuracy": 0.9062003179650239,
+      "validation_loss": 0.1892744064244052,
+      "validation_accuracy": 0.9490445859872612,
+      "validation_macro_f1": 0.9352415126358008,
+      "selected": true
+    },
+    {
+      "epoch": 5,
+      "phase": "afinado",
+      "seconds": 33.2,
+      "train_loss": 0.22547142779572618,
+      "train_accuracy": 0.9236883942766295,
+      "validation_loss": 0.14702582675291348,
+      "validation_accuracy": 0.9511677282377919,
+      "validation_macro_f1": 0.9363326163710326,
+      "selected": true
+    },
+    {
+      "epoch": 6,
+      "phase": "afinado",
+      "seconds": 33.4,
+      "train_loss": 0.18064702215917322,
+      "train_accuracy": 0.9395866454689984,
+      "validation_loss": 0.12730968572523627,
+      "validation_accuracy": 0.9628450106157113,
+      "validation_macro_f1": 0.9526812037761919,
+      "selected": true
+    },
+    {
+      "epoch": 7,
+      "phase": "afinado",
+      "seconds": 37.2,
+      "train_loss": 0.15763310626802352,
+      "train_accuracy": 0.9425391778332954,
+      "validation_loss": 0.11487255879379256,
+      "validation_accuracy": 0.9660297239915074,
+      "validation_macro_f1": 0.9582890544412491,
+      "selected": true
+    },
+    {
+      "epoch": 8,
+      "phase": "afinado",
+      "seconds": 39.5,
+      "train_loss": 0.1255880080852188,
+      "train_accuracy": 0.9598001362707245,
+      "validation_loss": 0.10059916164385918,
+      "validation_accuracy": 0.9660297239915074,
+      "validation_macro_f1": 0.9579707715378413,
+      "selected": false
+    },
+    {
+      "epoch": 9,
+      "phase": "afinado",
+      "seconds": 35.5,
+      "train_loss": 0.11031643373461479,
+      "train_accuracy": 0.9627526686350216,
+      "validation_loss": 0.09691571197205573,
+      "validation_accuracy": 0.9617834394904459,
+      "validation_macro_f1": 0.9495158387384647,
+      "selected": false
+    },
+    {
+      "epoch": 10,
+      "phase": "afinado",
+      "seconds": 35.7,
+      "train_loss": 0.09566333803322649,
+      "train_accuracy": 0.968430615489439,
+      "validation_loss": 0.09611505789893844,
+      "validation_accuracy": 0.9670912951167728,
+      "validation_macro_f1": 0.9605739264428571,
+      "selected": true
+    }
+  ],
+  "test_set_used": false
+}

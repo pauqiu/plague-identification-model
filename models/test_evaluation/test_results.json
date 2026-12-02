@@ -1,0 +1,474 @@
+{
+  "split": "test",
+  "images": 942,
+  "selection": "El modelo final se eligi\u00f3 con la macro-F1 de validaci\u00f3n antes de abrir la prueba.",
+  "final_model": "efficientnet_b3",
+  "test_opened_once": true,
+  "retrained_after_test": false,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "models": [
+    {
+      "correct": 924,
+      "images": 942,
+      "accuracy": 0.9808917197452229,
+      "macro_f1": 0.9773060276201494,
+      "pest_as_healthy": {
+        "missed": 5,
+        "pest_images": 578,
+        "rate": 0.00865051903114187
+      },
+      "pest_versus_healthy": {
+        "sensitivity": 0.9913494809688581,
+        "sensitivity_count": "573 de 578",
+        "true_positive": 573,
+        "false_negative": 5,
+        "pest_images": 578,
+        "specificity": 1.0,
+        "specificity_count": "364 de 364",
+        "true_negative": 364,
+        "false_positive": 0,
+        "healthy_images": 364
+      },
+      "per_class": [
+        {
+          "clase": "mango_gall_midge",
+          "soporte": 74,
+          "aciertos": 74,
+          "sensibilidad": 1.0,
+          "especificidad": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        {
+          "clase": "tomato_red_mites",
+          "soporte": 150,
+          "aciertos": 149,
+          "sensibilidad": 0.9933333333333333,
+          "especificidad": 1.0,
+          "precision": 1.0,
+          "f1": 0.9966555183946488
+        },
+        {
+          "clase": "tea_green_mirid",
+          "soporte": 189,
+          "aciertos": 179,
+          "sensibilidad": 0.9470899470899471,
+          "especificidad": 0.9933598937583001,
+          "precision": 0.9728260869565217,
+          "f1": 0.9597855227882037
+        },
+        {
+          "clase": "tea_helopeltis",
+          "soporte": 89,
+          "aciertos": 83,
+          "sensibilidad": 0.9325842696629213,
+          "especificidad": 0.9917936694021102,
+          "precision": 0.9222222222222223,
+          "f1": 0.9273743016759777
+        },
+        {
+          "clase": "tea_red_mites",
+          "soporte": 76,
+          "aciertos": 75,
+          "sensibilidad": 0.9868421052631579,
+          "especificidad": 0.9988452655889145,
+          "precision": 0.9868421052631579,
+          "f1": 0.9868421052631579
+        },
+        {
+          "clase": "healthy",
+          "soporte": 364,
+          "aciertos": 364,
+          "sensibilidad": 1.0,
+          "especificidad": 0.9913494809688581,
+          "precision": 0.986449864498645,
+          "f1": 0.9931787175989086
+        }
+      ],
+      "tea": {
+        "correct": 463,
+        "images": 480,
+        "pest_as_healthy": 4,
+        "pest_images": 354
+      },
+      "by_source": [
+        {
+          "source": "Multi-Crop Leaf Disease",
+          "correct": 162,
+          "images": 162
+        },
+        {
+          "source": "PlantVillage",
+          "correct": 299,
+          "images": 300
+        },
+        {
+          "source": "teaLeafBD",
+          "correct": 463,
+          "images": 480
+        }
+      ],
+      "confusion": [
+        [
+          74,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          149,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          179,
+          7,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          5,
+          83,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          75,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          364
+        ]
+      ],
+      "name": "EfficientNet-B3 afinada",
+      "key": "efficientnet_b3"
+    },
+    {
+      "correct": 890,
+      "images": 942,
+      "accuracy": 0.9447983014861996,
+      "macro_f1": 0.9370262025423632,
+      "pest_as_healthy": {
+        "missed": 12,
+        "pest_images": 578,
+        "rate": 0.020761245674740483
+      },
+      "pest_versus_healthy": {
+        "sensitivity": 0.9792387543252595,
+        "sensitivity_count": "566 de 578",
+        "true_positive": 566,
+        "false_negative": 12,
+        "pest_images": 578,
+        "specificity": 0.9642857142857143,
+        "specificity_count": "351 de 364",
+        "true_negative": 351,
+        "false_positive": 13,
+        "healthy_images": 364
+      },
+      "per_class": [
+        {
+          "clase": "mango_gall_midge",
+          "soporte": 74,
+          "aciertos": 74,
+          "sensibilidad": 1.0,
+          "especificidad": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        },
+        {
+          "clase": "tomato_red_mites",
+          "soporte": 150,
+          "aciertos": 148,
+          "sensibilidad": 0.9866666666666667,
+          "especificidad": 0.9873737373737373,
+          "precision": 0.9367088607594937,
+          "f1": 0.961038961038961
+        },
+        {
+          "clase": "tea_green_mirid",
+          "soporte": 189,
+          "aciertos": 177,
+          "sensibilidad": 0.9365079365079365,
+          "especificidad": 0.9774236387782205,
+          "precision": 0.9123711340206185,
+          "f1": 0.9242819843342036
+        },
+        {
+          "clase": "tea_helopeltis",
+          "soporte": 89,
+          "aciertos": 69,
+          "sensibilidad": 0.7752808988764045,
+          "especificidad": 0.9859320046893317,
+          "precision": 0.8518518518518519,
+          "f1": 0.8117647058823529
+        },
+        {
+          "clase": "tea_red_mites",
+          "soporte": 76,
+          "aciertos": 71,
+          "sensibilidad": 0.9342105263157895,
+          "especificidad": 0.9988452655889145,
+          "precision": 0.9861111111111112,
+          "f1": 0.9594594594594595
+        },
+        {
+          "clase": "healthy",
+          "soporte": 364,
+          "aciertos": 351,
+          "sensibilidad": 0.9642857142857143,
+          "especificidad": 0.9792387543252595,
+          "precision": 0.9669421487603306,
+          "f1": 0.9656121045392022
+        }
+      ],
+      "tea": {
+        "correct": 440,
+        "images": 480,
+        "pest_as_healthy": 10,
+        "pest_images": 354
+      },
+      "by_source": [
+        {
+          "source": "Multi-Crop Leaf Disease",
+          "correct": 162,
+          "images": 162
+        },
+        {
+          "source": "PlantVillage",
+          "correct": 288,
+          "images": 300
+        },
+        {
+          "source": "teaLeafBD",
+          "correct": 440,
+          "images": 480
+        }
+      ],
+      "confusion": [
+        [
+          74,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          148,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          177,
+          9,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          16,
+          69,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          71,
+          3
+        ],
+        [
+          0,
+          10,
+          0,
+          2,
+          1,
+          351
+        ]
+      ],
+      "name": "MobileNetV2 capa final",
+      "key": "mobilenet_v2_head"
+    },
+    {
+      "correct": 902,
+      "images": 942,
+      "accuracy": 0.9575371549893843,
+      "macro_f1": 0.9482190887987424,
+      "pest_as_healthy": {
+        "missed": 6,
+        "pest_images": 578,
+        "rate": 0.010380622837370242
+      },
+      "pest_versus_healthy": {
+        "sensitivity": 0.9896193771626297,
+        "sensitivity_count": "572 de 578",
+        "true_positive": 572,
+        "false_negative": 6,
+        "pest_images": 578,
+        "specificity": 0.9917582417582418,
+        "specificity_count": "361 de 364",
+        "true_negative": 361,
+        "false_positive": 3,
+        "healthy_images": 364
+      },
+      "per_class": [
+        {
+          "clase": "mango_gall_midge",
+          "soporte": 74,
+          "aciertos": 73,
+          "sensibilidad": 0.9864864864864865,
+          "especificidad": 1.0,
+          "precision": 1.0,
+          "f1": 0.9931972789115647
+        },
+        {
+          "clase": "tomato_red_mites",
+          "soporte": 150,
+          "aciertos": 149,
+          "sensibilidad": 0.9933333333333333,
+          "especificidad": 1.0,
+          "precision": 1.0,
+          "f1": 0.9966555183946488
+        },
+        {
+          "clase": "tea_green_mirid",
+          "soporte": 189,
+          "aciertos": 168,
+          "sensibilidad": 0.8888888888888888,
+          "especificidad": 0.9853917662682603,
+          "precision": 0.9385474860335196,
+          "f1": 0.9130434782608696
+        },
+        {
+          "clase": "tea_helopeltis",
+          "soporte": 89,
+          "aciertos": 78,
+          "sensibilidad": 0.8764044943820225,
+          "especificidad": 0.9742086752637749,
+          "precision": 0.78,
+          "f1": 0.8253968253968254
+        },
+        {
+          "clase": "tea_red_mites",
+          "soporte": 76,
+          "aciertos": 73,
+          "sensibilidad": 0.9605263157894737,
+          "especificidad": 0.9988452655889145,
+          "precision": 0.9864864864864865,
+          "f1": 0.9733333333333333
+        },
+        {
+          "clase": "healthy",
+          "soporte": 364,
+          "aciertos": 361,
+          "sensibilidad": 0.9917582417582418,
+          "especificidad": 0.9896193771626297,
+          "precision": 0.9836512261580381,
+          "f1": 0.9876880984952121
+        }
+      ],
+      "tea": {
+        "correct": 442,
+        "images": 480,
+        "pest_as_healthy": 4,
+        "pest_images": 354
+      },
+      "by_source": [
+        {
+          "source": "Multi-Crop Leaf Disease",
+          "correct": 161,
+          "images": 162
+        },
+        {
+          "source": "PlantVillage",
+          "correct": 299,
+          "images": 300
+        },
+        {
+          "source": "teaLeafBD",
+          "correct": 442,
+          "images": 480
+        }
+      ],
+      "confusion": [
+        [
+          73,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          149,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          168,
+          17,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          10,
+          78,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          73,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          361
+        ]
+      ],
+      "name": "MobileNetV2 afinada",
+      "key": "mobilenet_v2_finetune"
+    }
+  ]
+}

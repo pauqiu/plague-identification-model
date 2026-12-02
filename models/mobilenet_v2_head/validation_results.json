@@ -1,0 +1,117 @@
+{
+  "best_epoch": 5,
+  "validation_accuracy": 0.9447983014861996,
+  "validation_macro_f1": 0.9349855172818353,
+  "pest_as_healthy": {
+    "missed": 10,
+    "pest_images": 578,
+    "rate": 0.01730103806228374
+  },
+  "majority_baseline": {
+    "class_name": "healthy",
+    "accuracy": 0.386411889596603,
+    "macro_f1": 0.09290454313425218,
+    "pest_as_healthy": {
+      "missed": 578,
+      "pest_images": 578,
+      "rate": 1.0
+    }
+  },
+  "per_class": [
+    {
+      "clase": "mango_gall_midge",
+      "soporte": 74,
+      "precisi\u00f3n": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "clase": "tomato_red_mites",
+      "soporte": 150,
+      "precisi\u00f3n": 0.9433962264150944,
+      "recall": 1.0,
+      "f1": 0.970873786407767
+    },
+    {
+      "clase": "tea_green_mirid",
+      "soporte": 189,
+      "precisi\u00f3n": 0.9052631578947369,
+      "recall": 0.91005291005291,
+      "f1": 0.9076517150395779
+    },
+    {
+      "clase": "tea_helopeltis",
+      "soporte": 89,
+      "precisi\u00f3n": 0.8651685393258427,
+      "recall": 0.8651685393258427,
+      "f1": 0.8651685393258428
+    },
+    {
+      "clase": "tea_red_mites",
+      "soporte": 76,
+      "precisi\u00f3n": 0.9552238805970149,
+      "recall": 0.8421052631578947,
+      "f1": 0.895104895104895
+    },
+    {
+      "clase": "healthy",
+      "soporte": 364,
+      "precisi\u00f3n": 0.9724517906336089,
+      "recall": 0.9697802197802198,
+      "f1": 0.9711141678129299
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "seconds": 33.7,
+      "train_loss": 0.5047198292092182,
+      "train_accuracy": 0.8378378378378378,
+      "validation_loss": 0.28706648009344776,
+      "validation_accuracy": 0.9150743099787686,
+      "validation_macro_f1": 0.9011702934377319,
+      "selected": true
+    },
+    {
+      "epoch": 2,
+      "seconds": 33.1,
+      "train_loss": 0.2373070213871803,
+      "train_accuracy": 0.9300476947535771,
+      "validation_loss": 0.2183307818435686,
+      "validation_accuracy": 0.9256900212314225,
+      "validation_macro_f1": 0.9122089067225384,
+      "selected": true
+    },
+    {
+      "epoch": 3,
+      "seconds": 32.9,
+      "train_loss": 0.18673614103822136,
+      "train_accuracy": 0.9452645923234159,
+      "validation_loss": 0.18816610600506678,
+      "validation_accuracy": 0.940552016985138,
+      "validation_macro_f1": 0.9304711120926373,
+      "selected": true
+    },
+    {
+      "epoch": 4,
+      "seconds": 32.9,
+      "train_loss": 0.1563821191993182,
+      "train_accuracy": 0.9507154213036566,
+      "validation_loss": 0.17197126405009103,
+      "validation_accuracy": 0.9437367303609342,
+      "validation_macro_f1": 0.9325727128139315,
+      "selected": true
+    },
+    {
+      "epoch": 5,
+      "seconds": 32.7,
+      "train_loss": 0.13889438112152352,
+      "train_accuracy": 0.9584374290256643,
+      "validation_loss": 0.15603920096045087,
+      "validation_accuracy": 0.9447983014861996,
+      "validation_macro_f1": 0.9349855172818353,
+      "selected": true
+    }
+  ],
+  "test_set_used": false
+}
